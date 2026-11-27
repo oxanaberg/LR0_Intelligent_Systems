@@ -1,0 +1,25 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Все результаты сохраняются локально (для сдачи их прикладывают отдельно)
+runs/
+
+# MLflow, Optuna и вспомогательные файлы SQLite
+mlruns/
+mlartifacts/
+mlflow.db
+optuna.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Служебные файлы Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Временные документы Word
+~$*.docx
